@@ -1,0 +1,440 @@
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+    color: #263449;
+    line-height: 1.6;
+}
+
+/* Navigation */
+header {
+    background-color: #102a43;
+    padding: 18px 7%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #62c4e8;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 430px;
+    background:
+        linear-gradient(
+            rgba(16, 42, 67, 0.78),
+            rgba(16, 42, 67, 0.78)
+        ),
+        url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1")
+        center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.welcome {
+    color: #62c4e8;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    margin-bottom: 25px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background-color: #1598c5;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background-color: #087ca5;
+}
+
+/* Introduction */
+.intro {
+    text-align: center;
+    padding: 55px 10%;
+}
+
+.intro h2 {
+    color: #102a43;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    max-width: 750px;
+    margin: auto;
+}
+
+/* Feature Cards */
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px 7% 60px;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    flex: 1 1 240px;
+    max-width: 350px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+.feature-card h3 {
+    color: #102a43;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    margin-bottom: 18px;
+}
+
+.feature-card a {
+    color: #0786b1;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: #102a43;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.copyright {
+    margin-top: 20px;
+    color: #b8c7d9;
+    font-size: 13px;
+}
+
+/* Mobile Design */
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero {
+        min-height: 350px;
+    }
+}
+
+/* About Page */
+
+.page-banner {
+    background-color: #102a43;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.page-banner h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.page-banner p {
+    color: #c5d9e8;
+}
+
+
+/* About Content */
+
+.about-content {
+    padding: 60px 10%;
+    background-color: white;
+}
+
+.about-text {
+    max-width: 850px;
+    margin: auto;
+}
+
+.about-text h2 {
+    color: #102a43;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    margin-bottom: 18px;
+    line-height: 1.8;
+}
+
+
+/* Mission and Vision */
+
+.about-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px 7% 70px;
+    flex-wrap: wrap;
+}
+
+.info-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    flex: 1 1 250px;
+    max-width: 450px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+.info-card h2 {
+    color: #0786b1;
+    margin-bottom: 15px;
+}
+
+.info-card p {
+    line-height: 1.8;
+}
+
+/* Departments Page */
+
+.department-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 30px 7% 70px;
+}
+
+.department-card {
+    background-color: white;
+    flex: 1 1 260px;
+    max-width: 350px;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+
+    transition: transform 0.3s;
+}
+
+.department-card:hover {
+    transform: translateY(-5px);
+}
+
+.department-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.department-card h2 {
+    color: #102a43;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.department-card p {
+    color: #526477;
+    line-height: 1.7;
+}
+
+/* Campus Life Page */
+
+.activities {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 30px 7% 70px;
+}
+
+.activity-card {
+    background-color: white;
+    flex: 1 1 260px;
+    max-width: 350px;
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+
+    transition: transform 0.3s;
+}
+
+.activity-card:hover {
+    transform: translateY(-5px);
+}
+
+.activity-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.activity-content {
+    padding: 22px;
+}
+
+.activity-content h2 {
+    color: #102a43;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.activity-content p {
+    color: #526477;
+    line-height: 1.7;
+}
+
+/* Contact Page */
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 40px 7% 70px;
+    flex-wrap: wrap;
+}
+
+/* Contact Information */
+
+.contact-info {
+    background-color: #102a43;
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    flex: 1 1 250px;
+    max-width: 350px;
+}
+
+.contact-info h2 {
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+/* Contact Form */
+
+.contact-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    flex: 1 1 300px;
+    max-width: 550px;
+
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+.contact-form h2 {
+    color: #102a43;
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccd5df;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #1598c5;
+    border-color: #1598c5;
+}
+
+/* Submit Button */
+
+.contact-form button {
+    background-color: #1598c5;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #087ca5;
+}
